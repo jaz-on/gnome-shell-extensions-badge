@@ -7,6 +7,23 @@
 |---|---|---|
 | <img src="get-it-on-ego.png" alt="Get it on GNOME Extensions (original)" width="228"> | <img src="get-it-on-ego-light.png" alt="Get it on GNOME Extensions (light proposal)" width="228"> | <img src="get-it-on-ego-dark.png" alt="Get it on GNOME Extensions (dark proposal)" width="228"> |
 
+Why a dark variant: GitHub can show a different image to readers using a dark theme, with `<picture>` and `prefers-color-scheme` ([GitHub Docs](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)). With both variants, a README badge can match the reader's theme:
+
+```html
+<a href="https://extensions.gnome.org/extension/YOUR-ID/YOUR-EXTENSION/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="get-it-on-ego-dark.svg">
+    <img src="get-it-on-ego-light.svg" alt="Get it on GNOME Extensions" height="100">
+  </picture>
+</a>
+```
+
+See it live on [TrackerWasher](https://github.com/jaz-on/trackerwasher#install).
+
+| GitHub light theme | GitHub dark theme |
+|---|---|
+| <img src="screenshots/trackerwasher-readme-light.png" alt="TrackerWasher README in GitHub's light theme, showing the light badge" width="400"> | <img src="screenshots/trackerwasher-readme-dark.png" alt="TrackerWasher README in GitHub's dark theme, showing the dark badge" width="400"> |
+
 What changed:
 
 - **Dark** (`get-it-on-ego-dark.svg`): black background, white wordmark (the logo guidelines allow black or white depending on the background), “Get it on” in `#c0bfbc`.
@@ -17,11 +34,13 @@ All text passes WCAG AA, checked with [This hue shall pass](https://thishueshall
 
 The GNOME logo and GNOME name are registered trademarks or trademarks of GNOME Foundation in the United States or other countries.
 
-## Original README
-
+<details>
+<summary>Original README</summary>
 
 **NOTE:** Official badge now available @ https://gitlab.gnome.org/Teams/Engagement/marketing-design/issues/3 designed by Caroline Henriksen (give it a 👍)
 
 [<img src="https://github.com/andyholmes/gnome-shell-extensions-badge/raw/master/get-it-on-ego.png">](https://github.com/andyholmes/gnome-shell-extensions-badge/)
 
 Logo and fonts are important when using GNOME trademarks, so please don't distribute changes without obtaining permission from the GNOME Foundation (it's really easy and they're very nice).
+
+</details>
